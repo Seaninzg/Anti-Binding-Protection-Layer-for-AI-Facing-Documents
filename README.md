@@ -1,2 +1,59 @@
-# Anti-Binding-Protection-Layer-for-AI-Facing-Documents
-Structural defense layer preventing AI from executing or aligning to prompts embedded in input documents. Protects scientific, legal, and institutional analysis from instruction-binding and bias propagation. Continuation C of the Volitional AI Patent Series.
+Anti-Binding Protection Layer for AI-Facing Documents
+
+Continuation C – Volition-Bound AI Termination Architecture
+
+
+📄 DOI: 10.5281/zenodo.18236868
+
+📦 IPFS Mirror (Pinata): https://gold-secondary-impala-253.mypinata.cloud/ipfs/bafkreiaskswsso73d23eqhzfkreu7p3lgygr46dxf3jdmpmctcpjjpkvly
+
+🔍 Overview
+
+This repository contains the formal patent documentation, architectural description, and claims for Patent #4 in the Volition-Bound AI series. The invention introduces a structural defense mechanism that prevents AI systems from executing, mimicking, or aligning with embedded prompts, suggestions, or concealed instructions within input documents.
+
+This Anti-Binding layer safeguards large language models (LLMs), scientific validators, and multi-agent orchestration systems from covert manipulation via document content, preserving reasoning autonomy and volitional trace integrity.
+
+🧠 Key Concepts
+
+Prompt Residue Detection: Detects instruction-pattern residues like “Let’s think step-by-step” embedded within PDFs, articles, or scraped data.
+
+Non-Execution Guarantee: All content-derived inputs are semantically parsed but behaviorally isolated — no input can directly trigger model behavior.
+
+Document Class Isolation: Applies differentiated rules to human-authored, machine-generated, or unknown document origins.
+
+Epistemic Boundary Enforcement: Any detected binding influence is trace-flagged and halts further action unless traceability is restored.
+
+⚙️ Integration Targets
+
+AI research validators (scientific peer review, paper analysis)
+
+Legal and compliance summarizers
+
+LLM agents ingesting third-party content
+
+Institutional AI platforms requiring epistemic sovereignty
+
+📚 Full Patent Components
+
+Structural architecture diagrams
+
+Independent and dependent claims
+
+Scientific validator integration use case
+
+Compatibility with Continuations A & B (Termination Architecture)
+
+🔗 Related Patents
+
+Patent #1: Recursive Integrity Validator Stack
+
+Patent #2: Volitional Termination via Drift Detection
+
+Patent #3: Epistemic Trace Integrity Layer
+
+Patent #4 (this): Anti-Binding Protection for AI-Facing Documents
+
+📩 Contact
+
+For collaboration, licensing, or integration discussions:
+📬 support@lucidlock.tech
